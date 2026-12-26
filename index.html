@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#151012">
+  <meta name="application-name" content="Phantera">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Phantera">
+  <meta name="format-detection" content="telephone=no">
+  <title>Phantera Services Sdn Bhd | Kehadiran</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./phantera-192.png">
+  <link rel="stylesheet" href="./style.css?malam1">
+  <link rel="preload" href="./inter.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Kunci zoom: cubit, ketik dua kali, Ctrl + roda, Ctrl + dan Ctrl -. Ctrl 0 dibiarkan untuk balik ke 100%. -->
+  <style>html,body,body *{touch-action:pan-x pan-y!important}</style>
+  <script>
+  ['gesturestart','gesturechange','gestureend'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault();},{passive:false});});
+  window.addEventListener('wheel',function(e){if(e.ctrlKey||e.metaKey)e.preventDefault();},{passive:false});
+  window.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&!e.altKey&&(['+','-','=','_'].indexOf(e.key)>-1||e.code==='NumpadAdd'||e.code==='NumpadSubtract'))e.preventDefault();});
+  </script>
+</head>
+<body>
+  <div id="app"><div class="intro"><img src="./phantera-putih.svg" alt="Phantera Services Sdn Bhd" width="100"></div></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="modal" class="modal"><div id="modalContent"></div></dialog>
+  <dialog id="sitePanel" aria-labelledby="groupTitle"></dialog>
+  <script type="module" src="./app.js?malam1"></script>
+</body>
+</html>

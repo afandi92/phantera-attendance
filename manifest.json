@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Phantera",
+  "short_name": "Phantera",
+  "lang": "ms-MY",
+  "description": "Sistem kehadiran Phantera Services Sdn Bhd",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#800E25",
+  "theme_color": "#800E25",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src":"./phantera-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./phantera-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./phantera-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

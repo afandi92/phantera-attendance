@@ -1,0 +1,55 @@
+PHANTERA SERVICES SDN BHD
+Sistem Kehadiran
+
+Buka PRATONTON.html untuk melihat paparan contoh tanpa log masuk.
+
+Kemas kini laman yang sudah berfungsi
+
+1. Simpan salinan fail web lama sebagai sandaran.
+2. Muat naik index.html, semua fail .js, .css, .svg dan .png, inter.woff2, Inter-LICENSE.txt serta manifest.json dalam ZIP ke direktori web yang sama dengan index.html lama. Pastikan index.html berada di aras utama laman. Jika hosting menerima ZIP laman statik, index.html sudah berada di aras utama ZIP.
+3. config.js disalin tanpa perubahan daripada pakej asal. Jika laman aktif menggunakan konfigurasi yang berlainan, kekalkan config.js laman aktif.
+4. Buka semula laman melalui HTTPS. Muat semula jika paparan lama masih tersimpan pada telefon. Benarkan lokasi tepat dan kamera semasa merekodkan kehadiran.
+
+Tiada pemasangan SQL, perubahan jadual, tetapan Storage atau penerbitan semula Edge Functions diperlukan bagi sistem sedia ada yang sudah berfungsi. Pakej ini hanya mengandungi aplikasi web dan alat ujian tempatan. Simpan ZIP asal untuk rujukan bahagian pelayan.
+
+Ikon Phantera pada skrin utama
+
+• Letakkan index.html, manifest.json, apple-touch-icon.png, phantera-192.png, phantera-512.png dan phantera-maskable-512.png dalam direktori yang sama dengan fail web yang lain. Kekalkan nama fail dan huruf kecil.
+• Selepas GitHub Pages selesai menerbitkan laman, buka https://afandi92.github.io/phantera-attendance/ melalui telefon.
+• Pada iPhone, buka Safari, tekan Kongsi dan pilih Add to Home Screen. Aktifkan Open as Web App jika dipaparkan, kemudian tekan Add.
+• Pada Android, buka Chrome, tekan menu ⋮ dan pilih Add to Home screen. Pilih Install jika ditawarkan untuk membuka Phantera sebagai aplikasi.
+• Jika ikon lama masih muncul, tambah dahulu ikon baharu melalui pelayar dan semak logo sebelum membuang pintasan lama. Bentuk ikon bergantung pada tetapan telefon.
+• Aplikasi memerlukan sambungan internet untuk mengakses Supabase.
+
+Paparan admin
+
+• Setiap kali membuka menu Pekerja, Tapak atau Kehadiran, pilih tapak semula. Tekan anak panah kiri di sebelah nama tapak untuk kembali ke senarai dalam menu yang sama.
+• Dashboard menunjukkan bilangan pekerja aktif, bilangan yang masih di tapak dan senarai tapak. Tekan ikon muat semula untuk mendapatkan data terkini mengikut waktu Malaysia.
+• Hadir merangkumi pekerja aktif yang sudah merekodkan waktu masuk hari ini, termasuk yang sudah keluar. Belum hadir bermaksud tiada rekod masuk hari ini, tanpa mengambil kira jadual cuti.
+• Pekerja yang sudah hadir dikira di tapak rekod masuk. Pekerja lain dikira di tapak tugasan semasa.
+• Tekan nama tapak pada Dashboard untuk melihat waktu masuk, waktu keluar, GPS dan swafoto yang tersedia. Tekan × untuk kembali terus ke senarai semua tapak.
+• Dalam menu Tapak, pilih nama tapak untuk mengurusnya atau tekan Tambah tapak untuk mendaftar tapak baharu.
+• Dalam menu Kehadiran, pilih tapak, bulan dan tahun. Pilih pekerja jika perlu. Laporan Excel mengikut pilihan tersebut.
+• Pemadaman rekod melibatkan semua pekerja bagi tapak dan bulan lepas yang disahkan, termasuk swafoto. Semak tapak dan bulan sebelum mengesahkan. Fungsi cuba semula pembersihan swafoto melibatkan kerja tertangguh semua tapak. Mengganti fail web tidak memadam rekod.
+
+Senarai Pekerja
+
+• Nombor pada setiap tapak merangkumi akaun aktif dan tidak aktif mengikut penempatan semasa. Tanpa tapak mengandungi pekerja yang belum mempunyai penempatan sah.
+• Pilih tapak sebelum mencari nama, ID atau nombor telefon pekerja.
+• Tekan Urus untuk melihat nombor penuh, mengedit penempatan, menetapkan semula kata laluan atau menukar status akaun. Tekan Tambah untuk membuka borang pekerja baharu.
+
+Paparan pekerja
+
+• Pilih Pekerja dan log masuk menggunakan nombor telefon serta kata laluan asal. Admin menggunakan emel dan kata laluan.
+• Jam bulat menggunakan waktu Malaysia mengikut jam peranti. Waktu masuk dan keluar dipaparkan di bawahnya selepas rekod berjaya disimpan.
+• Tekan Lokasi GPS untuk menyemak jarak, radius tapak dan ketepatan atau untuk menyemak semula GPS.
+• Tekan Ambil foto, ambil swafoto dan tekan Rekod masuk atau Rekod keluar. Pastikan waktu direkodkan sebelum meninggalkan skrin.
+• Sejarah memaparkan rekod bulanan. Profil memaparkan tapak dan ID pekerja.
+
+Ujian pada PC Windows dengan Python
+
+1. Ekstrak ZIP ke folder baharu. Jalankan START_LOCAL.bat dalam folder tersebut.
+2. Besarkan tetingkap pelayar. Zum dimatikan dalam aplikasi; tekan Ctrl+0 untuk kembali ke 100%. Paparan PC bermula pada lebar tetingkap 781 piksel CSS. Skrin log masuk memaparkan logo di kiri dan borang di kanan. Pada telefon, tekan ikon nama di atas kanan untuk menukar bahasa atau log keluar. Pada PC, log keluar di bahagian bawah menu kiri.
+3. Selepas log masuk, semak menu di kiri. Buka Dashboard, tekan satu tapak dan tekan × untuk kembali ke senarai. Tekan tapak lain untuk menyemak maklumatnya.
+
+Fail .bat, .py dan .txt tidak diperlukan pada hosting. Aplikasi menggunakan internet dan sambungan Supabase asal. Rekod yang dihantar dengan akaun sebenar akan masuk ke sistem sebenar, termasuk apabila dibuka melalui PC tempatan.
